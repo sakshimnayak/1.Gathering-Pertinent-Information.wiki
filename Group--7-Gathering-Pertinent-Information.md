@@ -42,6 +42,13 @@ Finally, the day when we all go outside and test our designs on the final due da
 
 2.Ball
 
+![](https://user-images.githubusercontent.com/60034443/73056994-5e94c700-3eb6-11ea-88d4-d2ca58af7c01.jpg)
+
 3.Regulator
+
+![](https://user-images.githubusercontent.com/60034443/73057109-b2071500-3eb6-11ea-894f-e1c467ee456e.jpg)
 4.Plywood
+![](https://user-images.githubusercontent.com/60034443/73057245-001c1880-3eb7-11ea-8a96-ab1439d59356.jpg)
 5.DC motor
+
+![](https://user-images.githubusercontent.com/60034443/73057490-a10ad380-3eb7-11ea-860a-7169e6d4d0b1.jpg)
